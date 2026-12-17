@@ -25,7 +25,7 @@ How Google uses this data: https://policies.google.com/technologies/partner-site
 
 ## Usage statistics (Google Analytics for Firebase)
 
-To understand how many people play and which levels are too hard, the game uses Google Analytics for Firebase. It collects anonymous usage data such as app opens, session length, levels completed, stars and times, rewarded ads watched, the device model, operating system, language, approximate location (country or region, from the IP address) and an app instance ID. We do not send your name, email or any other information that identifies you. In the EEA, UK and Switzerland this follows the consent choices you make in the game's privacy message, which you can change at any time in Settings, Privacy options. Google's use of this data is described at https://policies.google.com/technologies/partner-sites.
+To understand how many people play and which levels are too hard, the game uses Google Analytics for Firebase. It collects usage data that does not directly identify you, such as app opens, session length, levels completed, stars and times, rewarded ads watched, the device model, operating system, language, approximate location (country or region, from the IP address) an app instance ID and, where allowed, the advertising ID. We do not send your name, email or any other information that identifies you. In the EEA, UK and Switzerland this follows the consent choices you make in the game's privacy message, which you can change at any time in Settings, Privacy options. Google's use of this data is described at https://policies.google.com/technologies/partner-sites.
 
 ## In-app purchases (Google Play)
 
